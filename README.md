@@ -107,7 +107,7 @@ print(f"Lectura: {pressure} PSI")
 
 ## 8. Dataset
 
-Este proyecto **no utiliza un dataset público**. Las imágenes de prueba fueron fotografías propias de manómetros industriales, tomadas por el equipo y almacenadas originalmente en Google Drive (`/content/drive/MyDrive/PDS2/`) para su uso en Google Colab. Se recomienda colocar las imágenes propias en la carpeta `images/` de este repositorio (ver `images/README.md`).
+Este proyecto **no utiliza un dataset público**. Las imágenes de prueba fueron fotografías propias de manómetros industriales, tomadas por el equipo y almacenadas originalmente en Google Drive (`/content/drive/MyDrive/PDS2/`) para su uso en Google Colab. Se recomienda colocar las imágenes propias en la carpeta `images/` de este repositorio.
 
 ## 9. Versiones de paquetes y entorno de desarrollo
 
